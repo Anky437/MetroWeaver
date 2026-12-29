@@ -1,0 +1,38 @@
+:root {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #e8e7df;
+  background: #242829;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --bg: #242829;
+  --bg-deep: #1d2224;
+  --sidebar: #202628;
+  --surface: #3d4645;
+  --surface-2: #46504e;
+  --surface-soft: rgba(191, 205, 196, 0.11);
+  --map: #b8c9be;
+  --map-ink: #29332f;
+  --text: #ecebe3;
+  --muted: #a6b0aa;
+  --muted-2: #78837e;
+  --accent: #f47b45;
+  --accent-soft: rgba(244, 123, 69, 0.12);
+  --orange-line: #f47b45;
+  --green-line: #789c84;
+  --ochre-line: #d7a45b;
+  --border: rgba(207, 218, 210, 0.28);
+  --border-strong: rgba(244, 123, 69, 0.65);
+  --font-mono: "Consolas", "Courier New", monospace;
+}
+
+* { box-sizing: border-box; }
+
+html { min-width: 320px; min-height: 100%; background: var(--bg); }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--bg); }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+::selection { background: rgba(244, 123, 69, .35); color: white; }

@@ -1,0 +1,62 @@
+
+{
+  "city": "Vasai-Virar",
+  "datasetVersion": "0.1.0",
+  "sourceReviewDate": "2026-12-22",
+  "coordinateSystem": "Schematic SVG canvas coordinates, not geographic coordinates",
+
+  "assumptions": {
+    "planningBudgetKm": 45,
+    "averageSpeedKmh": 30,
+    "stopDwellMinutesPerSegment": 0.5,
+    "transferPenaltyMinutes": 5
+  },
+
+  "zones": [
+    {"id":"Z01","name":"Naigaon West","x":70,"y":350,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z02","name":"Naigaon East","x":95,"y":385,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z03","name":"Vasai Road West","x":185,"y":310,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z04","name":"Vasai Road East","x":205,"y":345,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z05","name":"Manickpur","x":300,"y":270,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z06","name":"Sandor","x":270,"y":320,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z07","name":"Papdy","x":85,"y":150,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z08","name":"Vasai Fort / Killa","x":260,"y":325,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z09","name":"Nalasopara West","x":430,"y":220,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z10","name":"Nalasopara East","x":460,"y":250,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z11","name":"Achole","x":330,"y":155,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z12","name":"Tulinj","x":420,"y":315,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z13","name":"Moregaon","x":520,"y":340,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z14","name":"Nilemore","x":575,"y":325,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z15","name":"Pelhar","x":610,"y":360,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z16","name":"Virar West","x":650,"y":70,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z17","name":"Virar East","x":660,"y":120,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z18","name":"Bolinj","x":690,"y":330,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z19","name":"Agashi","x":720,"y":390,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"},
+    {"id":"Z20","name":"Arnala","x":750,"y":430,"latitude":null,"longitude":null,"population":null,"populationStatus":"pending-validation","populationSource":null,"populationReferenceYear":null,"wardIds":[],"positionStatus":"schematic"}
+  ],
+
+  "barriers": [],
+
+  "sourceRegister": [
+    {
+      "name": "VVCMC About Corporation",
+      "url": "https://vvcmc.in/en/about-corporation/",
+      "status": "reference"
+    },
+    {
+      "name": "VVCMC Town Planning",
+      "url": "https://vvcmc.in/en/town-planning/",
+      "status": "reference"
+    },
+    {
+      "name": "VVCMC Environmental Status Report 2022-23",
+      "url": "https://vvcmc.in/wp-content/uploads/2023/08/VVCMC_ESR_Report_V8_07-08-2023.pdf",
+      "status": "reference"
+    },
+    {
+      "name": "Western Railway Division Map 2022",
+      "url": "https://rb.indianrailways.gov.in/uploads/directorate/civil_engg/pdf/2022/WR%20BCT%20Division%20Map%202022.pdf",
+      "status": "reference"
+    }
+  ]
+}
