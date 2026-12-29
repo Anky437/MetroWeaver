@@ -5,3 +5,10 @@ dist/
 !.env.example
 .DS_Store
 Thumbs.db
+node_modules/
+dist/
+.env
+.env.*
+.mcp.json
+.DS_Store
+.mcp.json
